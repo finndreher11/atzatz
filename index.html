@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>finn.123 App</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+      position: relative;
+
+
+      /* Deutschlandflagge animiert */
+      background: linear-gradient( to bottom, black 33%, red 33%, red 66%, gold 66% );
+      background-size: 100% 300%;
+      animation: wave 6s infinite ease-in-out;
+    }
+
+    @keyframes wave {
+      0% { background-position: 0% 0%; }
+      50% { background-position: 0% 50%; }
+      100% { background-position: 0% 0%; }
+    }
+
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 80%;
+    }
+
+
+    button {
+      padding: 20px 40px;
+      font-size: 20px;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      background: rgba(255,255,255,0.9);
+      color: #000;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: white;
+    }
+
+    .left { position: absolute; left: 50px; }
+    .right { position: absolute; right: 50px; }
+    .center { position: absolute; }
+
+
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      color: white;
+      font-size: 14px;
+      background: rgba(0,0,0,0.6);
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+
+  <button class="left" onclick="openLeft()">links</button>
+  <button class="center" onclick="openCenter()">wm</button>
+  <button class="right" onclick="openRight()">rechts</button>
+
+
+  <div class="footer">entwickelt von finn</div>
+
+  <script>
+    function openLeft() {
+      window.location.href = "https://www.google.com/search?sca_esv=9809b91374a36a02&sxsrf=ANbL-n5UFL3x8MVd6AbhVyR-s1r36Qm5jw:1781768900637&udm=2&fbs=ADc_l-YGrpJMQtvjQ6h14rj-dfIrbPkd_Upq68wJVnEIgo2Pw7OnYMrjl88UHzU74qVFqdgbJdCH5RF0f9sIXiy93aCJG0yDEZGFmBwhFRq_3kh24YAEpe8FXWx2yQeSI2daCBObT7Sccj3OunyzoHrJdwrrWaHXH8qo-6o6wib56yAbzW4R-48gUusvRge3Xdo4yTpA0UbI98gB--NJFBoZVIxJKeV74Q&q=mittelfinger&sa=X&ved=2ahUKEwiB5pKzppCVAxXMQvEDHciXIVAQtKgLegQIHxAB&biw=1912&bih=948&dpr=1";
+    }
+
+
+    function openRight() {
+      window.location.href = "https://www.google.com/search?sca_esv=9809b91374a36a02&sxsrf=ANbL-n7xNlVirTKz9gKGZO-k1X16wbePQA:1781768963880&udm=2&fbs=ADc_l-YGrpJMQtvjQ6h14rj-dfIrbPkd_Upq68wJVnEIgo2Pwxu679PACFfTKv4n_1_FsyWcmsJ_9bzoaht0GJmpTAK6EUhXKyXhB5BaMxx7N7PXnjT6vetkPdmJCHpPkOvZ-28oQ58--U1IOS8BFzW_Bar3fApOnlzuOI_bzr8pFbD32ZIfD0Rdg4B4GNAP-tMHdDrDvR42&q=daumen+hoch&sa=X&ved=2ahUKEwiFoqfRppCVAxUfQvEDHUVUENQQtKgLegQIERAB&biw=1912&bih=948&dpr=1";
+    }
+
+
+    function openCenter() {
+      window.location.href = "https://www.google.com/search?q=deutschland+wm+spiele&oq=deutschland+wm&gs_lcrp=EgRlZGdlKhIIABBFGDsYgwEYsQMYgAQY-QcyEggAEEUYOxiDARixAxiABBj5BzIGCAEQRRg5Mg0IAhAAGIMBGLEDGIAEMg0IAxAAGIMBGLEDGIAEMg0IBBAAGIMBGLEDGIAEMg0IBRAAGIMBGLEDGIAEMgoIBhAAGLEDGIAEMg0IBxAAGIMBGLEDGIAEMg0ICBAAGIMBGLEDGIAEMggICRDpBxj8VdIBCDMyNDZqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8";
+    }
+  </script>
+
+
+</body>
